@@ -1,4 +1,5 @@
 #!/bin/bash
-echo "Setting up TidyBoxHub complete repository..."
+echo "Setting up TidyBoxHub environment..."
+chmod +x gradlew
 chmod +x desktop/build_macos.sh
-echo "All components ready!"
+echo "Setup complete."

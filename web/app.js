@@ -1,1 +1,1 @@
-console.log("TidyBoxHub Web Portal initialized.");
+console.log("TidyBoxHub Web Portal Initialized.");

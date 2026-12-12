@@ -1,13 +1,5 @@
-window.TIDYBOXHUB_CONFIG = {
-    brandName: "TidyBoxHub",
-    githubRepo: "ahmedsamara1277/TidyBoxHub",
-    downloads: {
-        macos: "",
-        windows: "",
-        android: ""
-    },
-    checkout: {
-        proAnnual: "",
-        lifetime: ""
-    }
+const CONFIG = {
+    appName: "TidyBoxHub",
+    version: "1.0.0",
+    localFirst: true
 };

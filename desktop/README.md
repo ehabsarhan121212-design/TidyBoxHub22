@@ -1,7 +1,4 @@
-# TidyBoxHub Desktop Wrapper (macOS & Windows)
+# TidyBoxHub Desktop Build Scripts
 
-Built with PyMuPDF and Native C-ABI bindings for offline execution.
-
-## Quick Build Commands
-- macOS: `./build_macos.sh`
-- Windows: `build_windows.bat`
+- Windows: Run `build_windows.bat`
+- macOS: Run `./build_macos.sh`
